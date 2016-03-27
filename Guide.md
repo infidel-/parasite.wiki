@@ -19,3 +19,17 @@ The first key part of the game is evolution. The parasite is an extremely flexib
 By evolving some improvements you will gain access to the body features screen. As you might've guessed, the body features belong to the current host. Growing the body features also costs energy. The features might modify the host body parameters or give you access to new abilities.
 
 After you evolve the brain probe, you can probe the brain of the current host to gain knowledge about the items it possesses and objects in the area. At the start of the game you will be forced to leave the dead bodies everywhere and sometimes attack random humans in plain sight of other ones. It is a sure way to cause panic and one of the key things you will need to learn about is sewers. Every area in the game has sewer hatches. Using these you can escape into the sewers switching the game into the region mode and opening a region map. The region map marks the panic with question marks and exclamation points. The higher is the panic in that area the more police will show up to patrol it.
+
+The early game ends with the parasite gaining access to the microhabitat and asking the question "What am I?" The microhabitat gives the player a place that has some degree of safety. And the raised question brings the game into a middle phase.
+
+## Mid-game
+
+After raising the human society knowledge to a needed level the parasite asks itself the question "What am I?" This gives the player access to the event timeline screen. This screen lists the timeline of events that led to the parasite being somewhere in a city. At the start of the game the parasite does not remember or know much about the events, so most of the are blanks. Using the few things it remembers, the player can investigate the clues to find out what exactly happened and what needs to be done to win the game. Each event has a location (given in parenthesis if known and marked on region map with an icon), one or more participants (which can be investigated to find its photo and location) and textual descriptions.
+
+While moving around the event area you will find clues lying around. You can pick them up and study them to gain more clues and knowledge about the events. If you have a knowledge about the event participants, their current location will be marked on the region map. Entering the area you can find these individuals, control them and use brain probe to learn more information. Some of them will of course be already dead due to the government coverup of the whole situation.
+
+When you learn the information about the key event in the timeline, you will know what did the parasite want to do initially. This knowledge will progress you further into the endgame phase.
+
+## Endgame
+
+Endgame phase consists of following the plot goals described in the goals screen.
