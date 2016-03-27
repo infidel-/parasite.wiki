@@ -1,0 +1,21 @@
+This page is a short guide on how to play the game. There is no in-depth information in it.
+
+## First steps
+
+Starting a new game you will see you (a purple blob), a dog near you (there is always a dog around) and maybe some building walls. The purple blob is an alien parasite that can hop on to other creatures, invade their bodies, connecting to nervous system and the like and control them. The catch is that the parasite cannot survive without a host (your energy steadily decreases with each passing turn, by the way, parasite is faster than the average human, so you have 2 actions in a turn, while all NPCs only have one) so it must use any available hosts to replenish energy and for various other reasons.
+
+To grab onto a host, you must frob it - move on its cell using numpad keys or QWEADZXC keys. Space button skips a full turn. After you attach to the host, the HUD will display the "Harden grip" action with a number 1. You can press the number 1 to select this action. It will spend a turn and the grip parameter will rise. When it rises enough, the "Invade host" action will appear. Press 2 and if the action was successful, you will be in control of the host. If it wasn't, you're most likely dead since you don't have enough energy for a second attempt!
+
+After gaining a host you will see it's parameters on the HUD. Notice the red "Control" number. The red number means it's very low (and it will lower with each turn). Low host control brings two problems with it: the first is that the host might be able to tear you off its body and run away. The second one is that you cannot compel the host to move where you want. Now you have two actions available: "Reinforce control", "Leave host". Try to keep control high enough so that you can move without any problems.
+
+Notice that most of the actions will spend some energy. If the parasite is currently controlling a host, its energy will be used for the action instead. And the energy of the parasite will rise up to the maximum with each turn. The energy of the host, however, will be passively spent each turn even when standing still. That means that no host will survive forever and at some point you will need to leave it to die and find a fresh one.
+
+## Early game
+
+The goals screen and short messages in the window should help you to progress through the early part of the game. At the start the HUD only has the bare minimum functions available. Progressing through the goals you will gain access to more screens.
+
+The first key part of the game is evolution. The parasite is an extremely flexible biological entity that can learn how to solve survival problems by evolving itself. Evolving costs host energy. The first improvement you gain through this is the brain probe. The probe allows parasite to learn things that its host knows - skills, items knowledge and later in the game, plot information. Most of the other improvements are bundled into evolution directions. After you choose the direction to evolve and spend some time waiting you will gain a random level 1 improvement from that direction. You can increase any known improvement to the 4th level by evolving further. Improvements give you access to static attribute bonuses, body features and new abilities.
+
+By evolving some improvements you will gain access to the body features screen. As you might've guessed, the body features belong to the current host. Growing the body features also costs energy. The features might modify the host body parameters or give you access to new abilities.
+
+After you evolve the brain probe, you can probe the brain of the current host to gain knowledge about the items it possesses and objects in the area. At the start of the game you will be forced to leave the dead bodies everywhere and sometimes attack random humans in plain sight of other ones. It is a sure way to cause panic and one of the key things you will need to learn about is sewers. Every area in the game has sewer hatches. Using these you can escape into the sewers switching the game into the region mode and opening a region map. The region map marks the panic with question marks and exclamation points. The higher is the panic in that area the more police will show up to patrol it.
