@@ -24,11 +24,11 @@ The early game ends with the parasite gaining access to the microhabitat and ask
 
 ## Mid-game
 
-After raising the human society knowledge to a needed level the parasite asks itself the question "What am I?" This gives the player access to the event timeline screen. This screen lists the timeline of events that led to the parasite being somewhere in a city. At the start of the game the parasite does not remember or know much about the events, so most of the are blanks. Using the few things it remembers, the player can investigate the clues to find out what exactly happened and what needs to be done to win the game. Each event has a location (given in parenthesis if known and marked on region map with an icon), one or more participants (which can be investigated to find its photo and location) and textual descriptions.
+After raising the human society knowledge to a needed level the parasite asks itself the question "What am I?" This gives the player access to the event timeline screen. This screen lists the timeline of events that led to the parasite being somewhere in the city. At the start of the game the parasite does not remember or know much about the events, so most of them are blanks. Using the few things it remembers as a starting point, the player can investigate the clues to find out what exactly happened and what needs to be done to win the game. Each event has a location (given in parenthesis if known and marked on region map with an icon), one or more participants (which can be investigated to find their photos and current locations) and flavor text.
 
-While moving around the event area you will find clues lying around. You can pick them up and study them to gain more clues and knowledge about the events. If you have a knowledge about the event participants, their current location will be marked on the region map. Entering the area you can find these individuals, control them and use brain probe to learn more information. Some of them will of course be already dead due to the government coverup of the whole situation.
+While moving around the event area you will find clues lying around. You can pick them up and study them to gain more clues and knowledge about the events. If you have the knowledge of the event participants, their current locations will be marked on the region map. In these areas you can find these individuals, control them and use brain probe to learn more information. Some of them will, of course, already be dead due to the government coverup of the whole situation.
 
-When you learn the information about the key event in the timeline, you will know what did the parasite want to do initially. This knowledge will progress you further into the endgame phase.
+When you learn the information about the particular key event in the timeline, the parasite will remember what it wanted to do initially. This knowledge will progress you further into the endgame phase.
 
 ## Endgame
 
