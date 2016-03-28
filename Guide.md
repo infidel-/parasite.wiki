@@ -22,6 +22,8 @@ After you evolve the brain probe, you can probe the brain of the current host to
 
 The early game ends with the parasite gaining access to the microhabitat and asking the question "What am I?" The microhabitat gives the player a place that has some degree of safety. And the raised question brings the game into a middle phase.
 
+Note that you can use weapons your host has after you've learned about them. To do this, point the mouse cursor on an NPC (the cursor will turn red) and click the left mouse button. Melee weapons can only be used to attack NPCs in the cells adjacent to the location of your host. The ranged weapons can be used to shoot anything you see on screen.
+
 ## Mid-game
 
 After raising the human society knowledge to a needed level the parasite asks itself the question "What am I?" This gives the player access to the event timeline screen. This screen lists the timeline of events that led to the parasite being somewhere in the city. At the start of the game the parasite does not remember or know much about the events, so most of them are blanks. Using the few things it remembers as a starting point, the player can investigate the clues to find out what exactly happened and what needs to be done to win the game. Each event has a location (given in parenthesis if known and marked on region map with an icon), one or more participants (which can be investigated to find their photos and current locations) and flavor text.
