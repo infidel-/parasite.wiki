@@ -45,6 +45,7 @@ by [Google](https://www.flaticon.com/authors/google):
 
 by [Nikita Golubev](https://www.flaticon.com/authors/nikita-golubev):
  * [https://www.flaticon.com/free-icon/swat_363058](https://www.flaticon.com/free-icon/swat_363058)
+ * [https://www.flaticon.com/free-icon/crisps_1920462](https://www.flaticon.com/free-icon/crisps_1920462)
 
 by [Baianat](https://www.flaticon.com/authors/baianat):
  * [https://www.flaticon.com/free-icon/surprised_132323](https://www.flaticon.com/free-icon/surprised_132323)
@@ -60,3 +61,6 @@ by [Vectors Market](https://www.flaticon.com/authors/vectors-market):
 
 by [Dave Gandy](https://www.flaticon.com/authors/dave-gandy):
  * [https://www.flaticon.com/free-icon/dot-and-circle_25615](https://www.flaticon.com/free-icon/dot-and-circle_25615)
+
+by [Pixel Buddha](https://www.flaticon.com/authors/pixel-buddha):
+ * [https://www.flaticon.com/free-icon/eye_179531](https://www.flaticon.com/free-icon/eye_179531)
